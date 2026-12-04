@@ -63,6 +63,20 @@ def render(bases, key, title, sub):
     im.save(OUT / f'{key}.jpg', 'JPEG', quality=80, optimize=True, progressive=True)
 
 
+def blog_posts():  # WEBBLOG=1 일 때만: content/webblog/*.md ('_' 시작·미래 날짜 제외 — lib/blog.ts 와 같은 규칙) → [(slug, title)]
+    import datetime, os, re
+    if not os.environ.get('WEBBLOG'): return []
+    today = os.environ.get('BUILD_DATE') or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+    out = []
+    for f in sorted((ROOT / 'content' / 'webblog').glob('[!_]*.md')):
+        head = f.read_text(encoding='utf-8').split(chr(10) + '---', 1)[0]
+        meta = dict(re.findall(r'^(\w+):\s*(.*?)\s*$', head, re.M))
+        date = meta.get('date') or meta.get('publishedAt') or ''
+        if meta.get('slug') and meta.get('title') and re.fullmatch(r'\d{4}-\d{2}-\d{2}', date) and date <= today:
+            out.append((meta['slug'], meta['title'].strip(chr(39) + chr(34))))
+    return out
+
+
 def main():
     force = '--force' in sys.argv
     OUT.mkdir(parents=True, exist_ok=True)
@@ -74,6 +88,8 @@ def main():
             ('cases', '정화조·변기·누수 시공사례', '시공사례 게시판 글 4건')] + \
            [(f'area-{c}', f'{c} 정화조·변기막힘·누수탐지 안내', '동네별 정화조수리 · 변기막힘 · 누수탐지') for c in cities] + \
            [(p['slug'], p['kw'], sub[p['service']]) for p in pages]
+    bp = blog_posts()
+    jobs += ([('blog', '변기막힘·하수구·누수탐지 블로그', '변기막힘 · 하수구막힘 · 누수탐지')] if bp else []) + [(f'blog-{s}', t, '변기막힘·하수구·누수탐지 블로그') for s, t in bp]
     jobs = [j for j in jobs if force or not (OUT / f'{j[0]}.jpg').exists()]
     # 배경 사진은 서비스 묶음(cases.json 태그)이 맞는 것만 — 누수 페이지에 변기 사진이 깔리지 않게
     cj = json.loads((ROOT / 'data' / 'cases.json').read_text(encoding='utf-8'))

@@ -1,0 +1,10173 @@
+[
+ {
+  "keyword": "하수구막힘",
+  "volume": 43210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지",
+  "volume": 35750,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는법",
+  "volume": 26810,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘",
+  "volume": 17550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "뚫어뻥",
+  "volume": 13720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대막힘",
+  "volume": 9040,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌변기뚫는법",
+  "volume": 4140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기막힘",
+  "volume": 4110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫어뻥",
+  "volume": 3730,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천하수구막힘",
+  "volume": 3630,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아랫집누수보상",
+  "volume": 3410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지기",
+  "volume": 3040,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수탐지",
+  "volume": 3010,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지업체",
+  "volume": 2790,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천누수탐지",
+  "volume": 2680,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수구막힘",
+  "volume": 2600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산누수탐지",
+  "volume": 2540,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫는기계",
+  "volume": 2420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산하수구막힘",
+  "volume": 2360,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성하수구막힘",
+  "volume": 2320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지비용",
+  "volume": 2300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러배관누수",
+  "volume": 2230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주누수탐지",
+  "volume": 2230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부변기막힘",
+  "volume": 2110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성동구누수탐지",
+  "volume": 2060,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구누수",
+  "volume": 1970,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주하수구막힘",
+  "volume": 1970,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러누수",
+  "volume": 1950,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포하수구막힘",
+  "volume": 1940,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금천구하수구막힘",
+  "volume": 1900,
+  "region": "금천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는기구",
+  "volume": 1840,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구누수탐지",
+  "volume": 1830,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수구뚫기",
+  "volume": 1780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주하수구막힘",
+  "volume": 1700,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구누수",
+  "volume": 1690,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉구누수탐지",
+  "volume": 1650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구누수탐지",
+  "volume": 1650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명하수구막힘",
+  "volume": 1640,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천하수구막힘",
+  "volume": 1640,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소",
+  "volume": 1620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세종하수구막힘",
+  "volume": 1620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주누수",
+  "volume": 1590,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부하수구막힘",
+  "volume": 1580,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구변기막힘",
+  "volume": 1580,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구하수구막힘",
+  "volume": 1550,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥하수구막힘",
+  "volume": 1540,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구누수탐지",
+  "volume": 1520,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주누수탐지",
+  "volume": 1520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구누수탐지",
+  "volume": 1510,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평누수",
+  "volume": 1470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사비용",
+  "volume": 1450,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배수구막힘",
+  "volume": 1430,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대뚫어뻥",
+  "volume": 1420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인누수",
+  "volume": 1390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉구누수",
+  "volume": 1370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산하수구막힘",
+  "volume": 1370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구누수탐지",
+  "volume": 1360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구누수",
+  "volume": 1340,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남하수구막힘",
+  "volume": 1340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양누수탐지",
+  "volume": 1310,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구누수탐지",
+  "volume": 1300,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "만수동누수",
+  "volume": 1300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구하수구막힘",
+  "volume": 1290,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양하수구막힘",
+  "volume": 1290,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구변기막힘",
+  "volume": 1280,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대뚫어뻥",
+  "volume": 1270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남하수구막힘",
+  "volume": 1260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구누수",
+  "volume": 1260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조처리",
+  "volume": 1250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남변기막힘",
+  "volume": 1250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초구누수탐지",
+  "volume": 1240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫기",
+  "volume": 1200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수",
+  "volume": 1200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구누수탐지",
+  "volume": 1200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산하수구막힘",
+  "volume": 1190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금천구변기막힘",
+  "volume": 1190,
+  "region": "금천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구하수구막힘",
+  "volume": 1180,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "역류",
+  "volume": 1170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구하수구막힘",
+  "volume": 1160,
+  "region": "구로구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대배수구막힘",
+  "volume": 1150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는비용",
+  "volume": 1150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조뚜껑",
+  "volume": 1140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수",
+  "volume": 1140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명누수탐지",
+  "volume": 1140,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주하수구막힘",
+  "volume": 1130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택변기막힘",
+  "volume": 1130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수",
+  "volume": 1120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천하수구막힘",
+  "volume": 1110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수탐지",
+  "volume": 1100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구누수탐지",
+  "volume": 1090,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실하수구막힘",
+  "volume": 1080,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구하수구막힘",
+  "volume": 1080,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천장누수",
+  "volume": 1080,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구누수탐지",
+  "volume": 1040,
+  "region": "구로구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구누수탐지",
+  "volume": 1030,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인하수구막힘",
+  "volume": 1030,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산변기막힘",
+  "volume": 1030,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금천구누수탐지",
+  "volume": 1020,
+  "region": "금천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포누수탐지",
+  "volume": 1020,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구누수",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구변기막힘",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포변기막힘",
+  "volume": 1010,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구누수탐지",
+  "volume": 1000,
+  "region": "영등포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주변기막힘",
+  "volume": 990,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산변기막힘",
+  "volume": 990,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명변기막힘",
+  "volume": 980,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥누수",
+  "volume": 980,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남누수",
+  "volume": 980,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문구변기막힘",
+  "volume": 970,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성동구변기막힘",
+  "volume": 960,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수",
+  "volume": 940,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구누수탐지",
+  "volume": 940,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주누수탐지",
+  "volume": 940,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구누수",
+  "volume": 920,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실천장누수",
+  "volume": 910,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부누수",
+  "volume": 900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김해하수구막힘",
+  "volume": 900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리하수구막힘",
+  "volume": 890,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구하수구막힘",
+  "volume": 880,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포누수",
+  "volume": 870,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산구누수탐지",
+  "volume": 860,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천변기막힘",
+  "volume": 860,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산변기막힘",
+  "volume": 850,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포하수구막힘",
+  "volume": 840,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구하수구막힘",
+  "volume": 830,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배관막힘",
+  "volume": 820,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초구누수",
+  "volume": 820,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구누수탐지",
+  "volume": 820,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주하수구막힘",
+  "volume": 810,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평누수탐지",
+  "volume": 800,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남구누수",
+  "volume": 800,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소비용",
+  "volume": 780,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강릉하수구막힘",
+  "volume": 780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수",
+  "volume": 780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구하수구막힘",
+  "volume": 780,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문구누수탐지",
+  "volume": 770,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구하수구막힘",
+  "volume": 770,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계양구변기막힘",
+  "volume": 770,
+  "region": "계양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실뚫어뻥",
+  "volume": 760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천싱크대막힘",
+  "volume": 760,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로구누수탐지",
+  "volume": 760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기광주누수",
+  "volume": 760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주변기막힘",
+  "volume": 760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구미누수탐지",
+  "volume": 760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치",
+  "volume": 750,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기누수",
+  "volume": 750,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구누수",
+  "volume": 750,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구변기막힘",
+  "volume": 750,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양누수",
+  "volume": 750,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남누수탐지",
+  "volume": 750,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기역류",
+  "volume": 740,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소변기막힘",
+  "volume": 740,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실세면대막힘",
+  "volume": 740,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포싱크대막힘",
+  "volume": 740,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구누수",
+  "volume": 730,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원하수구막힘",
+  "volume": 730,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "역류방지캡",
+  "volume": 730,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연수구하수구막힘",
+  "volume": 730,
+  "region": "연수구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구누수탐지",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전주누수탐지",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남누수",
+  "volume": 710,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천누수",
+  "volume": 710,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실하수구막힘",
+  "volume": 700,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구누수",
+  "volume": 700,
+  "region": "영등포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산누수탐지",
+  "volume": 690,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주하수구막힘",
+  "volume": 690,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구누수",
+  "volume": 680,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기광주누수탐지",
+  "volume": 680,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천변기막힘",
+  "volume": 680,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대누수",
+  "volume": 670,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전누수업체",
+  "volume": 670,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구변기막힘",
+  "volume": 660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계양구하수구막힘",
+  "volume": 660,
+  "region": "계양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산하수구막힘",
+  "volume": 660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주하수구막힘",
+  "volume": 660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양변기막힘",
+  "volume": 660,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천하수구막힘",
+  "volume": 650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도계량기누수",
+  "volume": 640,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리누수탐지",
+  "volume": 640,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥변기막힘",
+  "volume": 640,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수관막힘",
+  "volume": 630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소업체",
+  "volume": 620,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "계양구누수",
+  "volume": 620,
+  "region": "계양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관누수",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남구누수탐지",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당누수탐지",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주싱크대막힘",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남변기막힘",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시누수탐지",
+  "volume": 600,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구누수",
+  "volume": 600,
+  "region": "덕양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대뚫기",
+  "volume": 580,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러분배기누수",
+  "volume": 570,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수피해보상",
+  "volume": 570,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구누수",
+  "volume": 570,
+  "region": "구로구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산싱크대막힘",
+  "volume": 570,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산서구누수",
+  "volume": 570,
+  "region": "일산서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥누수탐지",
+  "volume": 570,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "연수구변기막힘",
+  "volume": 565,
+  "region": "연수구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구역류",
+  "volume": 560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리누수",
+  "volume": 560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남변기막힘",
+  "volume": 560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산누수",
+  "volume": 560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방하수구막힘",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천싱크대막힘",
+  "volume": 550,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관막힘",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구누수",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포누수",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대막힘비용",
+  "volume": 540,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구변기막힘",
+  "volume": 540,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미추홀구누수",
+  "volume": 540,
+  "region": "미추홀구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금천구누수",
+  "volume": 530,
+  "region": "금천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동구변기막힘",
+  "volume": 520,
+  "region": "남동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "난방배관누수",
+  "volume": 520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계양구누수탐지",
+  "volume": 520,
+  "region": "계양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "연수구누수",
+  "volume": 520,
+  "region": "연수구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인변기막힘",
+  "volume": 520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조크기",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트베란다누수",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부싱크대막힘",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫어뻥",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기누수",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수비용",
+  "volume": 500,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수책임",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성동구누수",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구하수구막힘",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구누수",
+  "volume": 500,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동구누수",
+  "volume": 500,
+  "region": "남동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성싱크대막힘",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "윗집누수",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성누수",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산누수",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인싱크대막힘",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산싱크대막힘",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평하수구막힘",
+  "volume": 480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도배관누수",
+  "volume": 480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지사",
+  "volume": 480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트외벽누수",
+  "volume": 480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘가격",
+  "volume": 470,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수",
+  "volume": 470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로구누수",
+  "volume": 470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구월동누수",
+  "volume": 470,
+  "region": "구월",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양하수구막힘",
+  "volume": 470,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기배관막힘",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구변기막힘",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산하수구막힘",
+  "volume": 450,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄하수구막힘",
+  "volume": 450,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실막힘",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수비용",
+  "volume": 440,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구변기막힘",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산구누수",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포누수탐지",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원누수업체",
+  "volume": 440,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남싱크대막힘",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당누수",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구변기막힘",
+  "volume": 440,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수전문업체",
+  "volume": 430,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아랫집누수",
+  "volume": 430,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주누수",
+  "volume": 430,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "뚫어",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구막힘비용",
+  "volume": 420,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배관누수",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수탐지기",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산하수구막힘",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포항하수구막힘",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구변기막힘",
+  "volume": 420,
+  "region": "구로구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양싱크대막힘",
+  "volume": 420,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동구하수구막힘",
+  "volume": 420,
+  "region": "남동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동안구누수탐지",
+  "volume": 420,
+  "region": "동안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산누수업체",
+  "volume": 420,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구누수",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목포누수",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명누수",
+  "volume": 410,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인누수업체",
+  "volume": 410,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대뚫어뻥",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "frp정화조",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘비용",
+  "volume": 400,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수탐지비용",
+  "volume": 400,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원변기막힘",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "염창동누수",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의왕누수탐지",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수리",
+  "volume": 380,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫기",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수공사",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구변기막힘",
+  "volume": 380,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문구누수",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수감지기",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동두천누수",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌싱크대뚫는법",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산누수탐지",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산하수구막힘",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시누수",
+  "volume": 360,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조막힘",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성하수구막힘",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동두천누수탐지",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안누수업체",
+  "volume": 350,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배관막힘",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포싱크대막힘",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄싱크대막힘",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상록구누수탐지",
+  "volume": 340,
+  "region": "상록구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안싱크대막힘",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방싱크대막힘",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁기배수구역류",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가스누수탐지기",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일배책누수",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남누수",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초누수",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주변기막힘",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의왕누수",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫는비용",
+  "volume": 320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구변기막힘",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남싱크대막힘",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주누수업체",
+  "volume": 320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구하수구막힘",
+  "volume": 320,
+  "region": "덕양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트하수구막힘",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조배수구막힘",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빗물누수",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동구누수탐지",
+  "volume": 310,
+  "region": "남동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천누수",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리변기막힘",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산누수업체",
+  "volume": 310,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "산본누수탐지",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천변기막힘",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독정화조",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온수배관누수",
+  "volume": 300,
+  "region": "온수",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수비용",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "만안구누수탐지",
+  "volume": 300,
+  "region": "만안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안화장실누수",
+  "volume": 295,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배수구뚫기",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는기계",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다천장누수",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러실누수",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시하수구막힘",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화장실누수",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스프링쿨러누수",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트탑층누수",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄누수탐지",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "뚫어펑",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대누수",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수유동누수",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구싱크대막힘",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주누수공사",
+  "volume": 265,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘업체",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "역류방지기",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수설비",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍성누수",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양변기막힘",
+  "volume": 260,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성누수탐지",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천서구변기막힘",
+  "volume": 255,
+  "region": "인천 서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실배수구막힘",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힘",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천정화조",
+  "volume": 250,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대배관막힘",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진하수구막힘",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수소송",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄변기막힘",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미추홀구하수구막힘",
+  "volume": 250,
+  "region": "미추홀구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕동누수탐지",
+  "volume": 250,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "진접누수탐지",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구하수구막힘",
+  "volume": 250,
+  "region": "영등포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주누수탐지",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주안변기막힘",
+  "volume": 245,
+  "region": "주안",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수관막힘",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수검사비용",
+  "volume": 240,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "윗집화장실누수",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분배기누수",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수피해복구",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로누수",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진해누수",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백마누수",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원종동누수탐지",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주누수탐지업체",
+  "volume": 235,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치비용",
+  "volume": 230,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조뚜껑교체",
+  "volume": 230,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배관누수",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당하수구막힘",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는곳",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실누수",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수탐지",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수공사",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러온수배관누수",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원누수탐지",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목동누수",
+  "volume": 230,
+  "region": "목동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도누수",
+  "volume": 230,
+  "region": "송도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화곡변기막힘",
+  "volume": 225,
+  "region": "화곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는업체비용",
+  "volume": 220,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조가격",
+  "volume": 220,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진누수탐지",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중구누수탐지",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울변기막힘",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수업체",
+  "volume": 220,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포싱크대막힘",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시하수구막힘",
+  "volume": 220,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산변기막힘",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천서구하수구막힘",
+  "volume": 220,
+  "region": "인천 서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전누수탐지업체",
+  "volume": 220,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대뚫는비용",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "귀뚜라미보일러누수",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지방법",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥누수",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수방지",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구누수업체",
+  "volume": 210,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "불광동누수",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라누수",
+  "volume": 210,
+  "region": "청라",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로누수탐지",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫어",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구누수탐지",
+  "volume": 210,
+  "region": "덕양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주누수탐지업체",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌하수구뚫는법",
+  "volume": 205,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방배수구막힘",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산변기뚫는업체",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기뚫는법",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수공사비용",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러누수탐지",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실천장누수",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라누수탐지비용",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트배관누수",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아랫집화장실누수",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평구누수탐지",
+  "volume": 200,
+  "region": "부평구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사하구누수",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택누수업체",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라변기막힘",
+  "volume": 200,
+  "region": "청라",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대하수구역류",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫음기계",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울누수탐지",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대누수",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화장실천장누수",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포누수탐지",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양누수탐지",
+  "volume": 190,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평누수탐지",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천누수탐지",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산누수",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안누수탐지업체",
+  "volume": 190,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라하수구막힘",
+  "volume": 190,
+  "region": "청라",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파누수",
+  "volume": 185,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조업체",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫음비용",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실하수구역류",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁실배수구막힘",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관뚫는비용",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수합병정화조",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "물티슈변기막힘",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조비용",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도꼭지누수",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조펌프",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진누수",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트우수관누수",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목포누수탐지",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구싱크대막힘",
+  "volume": 180,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신월동누수탐지",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상계동누수",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초누수탐지",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천동구변기막힘",
+  "volume": 175,
+  "region": "인천 동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대뚫기",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조냄새",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지장비",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "집누수",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트바닥누수",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "밀양누수",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외벽누수",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산강서구누수",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수탐지업체",
+  "volume": 170,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕동누수",
+  "volume": 170,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산싱크대막힘",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천누수탐지",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금촌누수",
+  "volume": 165,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구의동누수",
+  "volume": 165,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트싱크대막힘",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목포하수구막힘",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "익산변기막힘",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청음식누수탐지기",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수원인",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구막힘공구",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방화동누수탐지",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥시누수",
+  "volume": 160,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평누수",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천누수업체",
+  "volume": 160,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "공주누수",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주누수업체",
+  "volume": 160,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산남구누수",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산변기막힘",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지기비용",
+  "volume": 155,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "거모동누수",
+  "volume": 155,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병점누수",
+  "volume": 155,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "개수대막힘",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관뚫기",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫는약",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘원인",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁실누수",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지전문업체",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수검사",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지가격",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러배관누수비용",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수수리비용",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "거실천장누수",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화곡동누수",
+  "volume": 150,
+  "region": "화곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "방학동누수",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구월동누수탐지",
+  "volume": 150,
+  "region": "구월",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "속초누수",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도누수",
+  "volume": 150,
+  "region": "영종도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구변기막힘",
+  "volume": 145,
+  "region": "덕양구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수리업체",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기자주막힘",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천정누수",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수업체",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수공사비용",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러바닥누수",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대누수수리",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천서구누수탐지",
+  "volume": 140,
+  "region": "인천 서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "방배동누수",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화곡동누수탐지",
+  "volume": 140,
+  "region": "화곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당싱크대막힘",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포화장실누수",
+  "volume": 140,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원싱크대막힘",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산누수전문업체",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구변기막힘",
+  "volume": 140,
+  "region": "영등포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라누수탐지",
+  "volume": 140,
+  "region": "청라",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫어주는업체",
+  "volume": 135,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부아파트누수",
+  "volume": 135,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수정화조",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관뚫는업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌변기뚫기",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수탐지업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조처리업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라누수",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수점검비용",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수설비업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수수리",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산누수탐지",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계산동누수",
+  "volume": 130,
+  "region": "계산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원종동누수",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천장누수공사비용",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도광주누수탐지",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주변기막힘",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오정구누수탐지",
+  "volume": 130,
+  "region": "오정구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대하수구막힘",
+  "volume": 125,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌하수구뚫기",
+  "volume": 125,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남자소변기막힘",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수구뚫기",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대하수구막힘비용",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트벽누수",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조누수",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지붕누수",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방바닥누수",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러관누수",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수공사비용",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "자양동누수탐지",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천서구누수",
+  "volume": 120,
+  "region": "인천 서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동누수탐지",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파누수탐지",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포누수업체",
+  "volume": 120,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시누수탐지",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천누수탐지업체",
+  "volume": 120,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도누수탐지",
+  "volume": 120,
+  "region": "송도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시누수업체",
+  "volume": 115,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산누수공사",
+  "volume": 115,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평구변기막힘",
+  "volume": 115,
+  "region": "부평구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조막힘",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁실하수구막힘",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌변기뚫는비용",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양변기막힘",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "pe정화조",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치방법",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상수도누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트옥상누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수탐지",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수점검",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수전누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실누수공사",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수탐지비용",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수원인",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수유동누수탐지",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수복구",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목동누수탐지",
+  "volume": 110,
+  "region": "목동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주누수업체",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "검단누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천시누수탐지",
+  "volume": 110,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리시누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남시누수탐지",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평촌누수탐지",
+  "volume": 110,
+  "region": "평촌",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수내용증명",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동안구하수구막힘",
+  "volume": 110,
+  "region": "동안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도광주누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천변기막힘",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보령누수",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배수구역류",
+  "volume": 105,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산누수",
+  "volume": 105,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화곡누수탐지",
+  "volume": 105,
+  "region": "화곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫는",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주싱크대막힘",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁실배수구역류",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구막힘가격",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조폐쇄",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주변기막힘",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조에어펌프",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가정용정화조",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소방배관누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사업체",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청도누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아래층누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트정화조청소",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트보일러누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대물막힘",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "면목동누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장안동누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중화동누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당동누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신림동누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천수도누수",
+  "volume": 100,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시누수탐지",
+  "volume": 100,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥시누수탐지",
+  "volume": 100,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서귀포누수",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평구하수구막힘",
+  "volume": 100,
+  "region": "부평구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원미구누수탐지",
+  "volume": 100,
+  "region": "원미구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "행신동누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍천누수탐지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁실역류",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수구역류",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기배관막힘비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫어",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조용량",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진정화조",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조뚜껑교체비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "빗물누수업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "난방누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목포누수업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성내동누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중계동누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "불광동누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울누수업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "과천누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리시누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가평누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산누수탐지업체",
+  "volume": 90,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주시누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수지누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당화장실누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미추홀구누수탐지",
+  "volume": 90,
+  "region": "미추홀구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동두천하수구막힘",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미아동누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사하구누수업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원화장실누수",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화도읍누수탐지",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조원리",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도광주하수구막힘",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계산누수탐지",
+  "volume": 85,
+  "region": "계산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당누수",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지용인",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지인천",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕변기막힘",
+  "volume": 85,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕하수구막힘",
+  "volume": 85,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대막힘업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기뚫는비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구막힘업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조보수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수관뚫기",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도막힘비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조관리업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "5인용정화조",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형정화조",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빗물누수탐지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수감지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수확인",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방이동누수탐지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수진단비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥누수공사비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산누수업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장유누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수피해",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구싱크대막힘",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문누수탐지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상도동누수탐지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구누수업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구누수업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마두동누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기흥구누수탐지",
+  "volume": 80,
+  "region": "기흥구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "봉담누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보령누수탐지",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서해구누수탐지",
+  "volume": 80,
+  "region": "서해구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조설치비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "행신동누수",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁기배관역류",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대뚫는비용",
+  "volume": 75,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라외벽누수",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대배수관막힘",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로디지털단지하수구막힘",
+  "volume": 75,
+  "region": "구로디지털단지",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마석싱크대막힘",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화곡하수구막힘",
+  "volume": 75,
+  "region": "화곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조역류",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁기배수구막힘",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구역류방지",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기역류",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성정화조",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도관누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수전문",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러난방배관누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실바닥누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "윗층누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조폐쇄방법",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수탐지",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전농동누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트보일러배관누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방배동누수탐지",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "암사동누수탐지",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신월동누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "봉천동누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초동누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연수구누수탐지",
+  "volume": 70,
+  "region": "연수구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구정화조청소",
+  "volume": 70,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "해운대하수구막힘",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주시누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영통구누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광산구누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성누수업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "간석동누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성싱크대막힘",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부누수업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산화장실누수",
+  "volume": 70,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "만안구하수구막힘",
+  "volume": 70,
+  "region": "만안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도하수구막힘",
+  "volume": 70,
+  "region": "송도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부곡동누수탐지",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양변기누수",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실뚫기",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫음가격",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도막힘공사",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트변기막힘",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주하수구뚫음",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대막힘비용",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구월하수구막힘",
+  "volume": 65,
+  "region": "구월",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보정동누수",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수공사비용",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치신고",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러배관막힘",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대역류비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택정화조",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도뚫기",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천정화조",
+  "volume": 60,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조맨홀뚜껑",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수리비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대역류방지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도배관막힘",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조설치",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조펌프교체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수공사",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미세누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수보수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군산누수업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조교체비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트윗집누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라천장누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미세누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수관누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상수도누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "망원동누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원룸누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라화장실누수",
+  "volume": 60,
+  "region": "청라",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄화장실누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파변기막힘",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "독산동누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방학동누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창동누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "번동누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진접누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명지누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주누수업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "기흥구누수",
+  "volume": 60,
+  "region": "기흥구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산시누수탐지",
+  "volume": 60,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "처인구누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당변기막힘",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고강동누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목동하수구막힘",
+  "volume": 60,
+  "region": "목동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주누수업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산화장실누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산아파트누수",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수확인방법",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정읍누수탐지",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산동구누수탐지",
+  "volume": 60,
+  "region": "일산동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산동구하수구막힘",
+  "volume": 60,
+  "region": "일산동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁기배수관역류",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대물막힘",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫어주는곳",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주변기막힘",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택누수탐지",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기누수수리",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "숨고누수",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "결로누수",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "자양동누수",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구누수탐지업체",
+  "volume": 55,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양누수탐지업체",
+  "volume": 55,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수공사",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천누수업체",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실누수원인",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대막힘비용",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평내누수",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안중누수",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구누수업체",
+  "volume": 55,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배관",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조시공",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영월누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천하수구뚫음",
+  "volume": 50,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주도하수구막힘",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성정화조",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치기준",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조관리",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조냄새제거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포정화조",
+  "volume": 50,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기바닥누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오피스텔누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러누수수리",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천정누수공사",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온수누수",
+  "volume": 50,
+  "region": "온수",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "난방배관누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다바닥누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수장비",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수분쟁",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수원인",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "역삼동누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연희동누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "물탱크누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외벽누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지소견서",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수내시경",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성수동누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산화장실누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성정화조청소",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방바닥누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상계동변기막힘",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "개봉동누수",
+  "volume": 50,
+  "region": "개봉",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대치동누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방이동누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가락동누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수공사",
+  "volume": 50,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "검단누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천아파트누수",
+  "volume": 50,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천남동구누수탐지",
+  "volume": 50,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대림동누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원보일러누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양누수업체",
+  "volume": 50,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수탐지업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "기흥누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구정화조",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수지누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양화장실누수",
+  "volume": 50,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "호평동누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄누수업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세종누수업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수원인",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수확인방법",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수원인",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산누수탐지비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문누수탐지",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화도읍누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지하주차장누수",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제물포구하수구막힘",
+  "volume": 50,
+  "region": "제물포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫는곳",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배관막힘",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수관역류",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "익산하수구뚫음",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대하수구뚫기",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기뚫기",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기뚫기비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍천정화조",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태안정화조",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수견적",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지업체추천",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실누수공사비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로동누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원누수공사",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방천장누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수공사비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대막힘가격",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지기사용법",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽면누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "선부동누수탐지",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양시누수탐지",
+  "volume": 45,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당누수업체",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관양동누수탐지",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천역누수탐지",
+  "volume": 45,
+  "region": "부천역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지수원",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전누수탐지전문업체",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소사구누수탐지",
+  "volume": 45,
+  "region": "소사구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안방천장누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "향남누수",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평정화조",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가하수구막힘",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세면대물막힘",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수구역류방지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관막힘비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조방수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수배관막힘",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실뚫는업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "합병정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오폐수정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수전문가",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가천장누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수진단",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수업체추천",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천연수구누수탐지",
+  "volume": 40,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원시누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치신고서",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "응암동누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소방펌프누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수방수공사",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수복구업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원누수탐지업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "중곡동누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수수리",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구누수업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상도동누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청담동누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "길동누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실하수구막힘",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연희동누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하안동누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시누수",
+  "volume": 40,
+  "region": "광명",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택시누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "처인구누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포정화조청소",
+  "volume": 40,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택누수탐지업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마석누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목동변기막힘",
+  "volume": 40,
+  "region": "목동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배곧하수구막힘",
+  "volume": 40,
+  "region": "배곧",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사견적서",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포시누수탐지",
+  "volume": 40,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "달서구누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수관누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신정동누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수공사",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "논산정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조폐쇄비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "통영누수탐지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영주누수",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실정화조",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수구뚫는업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫음업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "막힌변기뚫는업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방막힘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실바닥막힘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안정화조청소",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트배수구막힘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천정화조청소",
+  "volume": 35,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지기대여",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천정화조",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수배관공사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러누수비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "설비누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수탐지",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수공사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "형제누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천정누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라누수공사비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트욕실누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트온수배관누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외부누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "필로티누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수공사비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트난방배관누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방수누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "계단누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수탐지비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수방수업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트아랫집누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가스누수탐지",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수전문업체",
+  "volume": 35,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천남동구누수",
+  "volume": 35,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "봉천동변기막힘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "산곡동누수탐지",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양누수공사",
+  "volume": 35,
+  "region": "안양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남누수공사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영통누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "거실누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구보일러누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남누수탐지업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영통누수탐지",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포누수업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "위례누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동공단하수구막힘",
+  "volume": 35,
+  "region": "남동공단",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택천장누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수확인비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "의왕변기막힘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평내동누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마석누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수가격",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지출장비",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진누수업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "외벽빗물누수",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도변기막힘",
+  "volume": 35,
+  "region": "송도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화장실누수비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "역곡누수탐지",
+  "volume": 35,
+  "region": "역곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산서구하수구막힘",
+  "volume": 35,
+  "region": "일산서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조교체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설비",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조준설",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조기포발생기",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "위례하수구막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "횡주관막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수관누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수합병정화조가격",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수진단업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수배관누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수감정",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소화전누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구정화조공사",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조신고",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스프링클러누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수업체비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주화장실누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울싱크대막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장안동누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "망원동누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구누수업체",
+  "volume": 30,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당동누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방화동누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "독산동누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천호동누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "쌍문동누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구의동누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성산동누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울누수탐지업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천화장실누수",
+  "volume": 30,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "검단구하수구막힘",
+  "volume": 30,
+  "region": "검단구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "작전동누수탐지",
+  "volume": 30,
+  "region": "작전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천빗물누수",
+  "volume": 30,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전하수구뚫음",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주시누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장안구누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물외벽누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공주시누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평촌누수",
+  "volume": 30,
+  "region": "평촌",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인누수탐지업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도누수탐지",
+  "volume": 30,
+  "region": "영종도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "병점누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도하수구막힘",
+  "volume": 30,
+  "region": "영종도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "위례변기막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화정동누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐사업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "진천누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수수리업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수영구누수탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상록구하수구막힘",
+  "volume": 30,
+  "region": "상록구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화도누수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시정화조청소업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관뚫음",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산배관막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도배관막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대배수관역류",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실뚫어",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온수배관막힘",
+  "volume": 25,
+  "region": "온수",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배수관막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관역류",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실하수구뚫기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수구뚫기비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주시하수구막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘역류",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대배관역류",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구역류비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기막힘출장",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세탁기하수구막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구뚫기비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대변기막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치가격",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조판매",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시정화조",
+  "volume": 25,
+  "region": "고양",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "속초정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조내부청소",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원정화조청소",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이동식정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가평정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "괴산정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보령정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍성정화조",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실바닥누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다누수페인트",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오피스텔천장누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베스트누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수점검업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "거실바닥누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고시원누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수찾기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "위층누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수시공",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트외벽누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아랫집누수공사",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화장실누수공사비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창문누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고척동누수탐지",
+  "volume": 25,
+  "region": "고척",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금호누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수공사",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샤시누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구누수탐지업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로동누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광장동누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신림동누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성수동누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구누수공사",
+  "volume": 25,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장유누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천미추홀구누수",
+  "volume": 25,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고척누수탐지",
+  "volume": 25,
+  "region": "고척",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부엌누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시스템에어컨천장누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전누수설비",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경북누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산누수공사",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대방동누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기누수비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천시누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구정화조청소",
+  "volume": 25,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송탄하수구막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택누수공사",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "산본누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부천장누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산누수업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택보일러누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수접착제",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대부도하수구막힘",
+  "volume": 25,
+  "region": "대부도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주변기뚫는곳",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주천장누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화명동누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수수리비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕동변기막힘",
+  "volume": 25,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평구정화조수리",
+  "volume": 25,
+  "region": "부평구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사비",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지성남",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구누수탐지비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나주누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구미누수탐지업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천계양구누수탐지",
+  "volume": 25,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평역하수구막힘",
+  "volume": 25,
+  "region": "부평역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼송누수탐지",
+  "volume": 25,
+  "region": "삼송",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서해구하수구막힘",
+  "volume": 25,
+  "region": "서해구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문경누수탐지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트안방천장누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조푸기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중구정화조청소",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관누수",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산동구변기막힘",
+  "volume": 25,
+  "region": "일산동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산서구누수탐지",
+  "volume": 25,
+  "region": "일산서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소변기뚫어뻥",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실소변기막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라하수구막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구정화조",
+  "volume": 20,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공기공급장치",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부패정화조",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "예산정화조",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천정화조",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구정화조청소",
+  "volume": 20,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배수펌프",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소방배관누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상수도관누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소변기누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "운정누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구누수업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관누수탐지기",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도배관누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥누수공사",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공릉동누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구누수업체",
+  "volume": 20,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당동하수구막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공릉동누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구누수탐지업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성산동누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "검단구누수탐지",
+  "volume": 20,
+  "region": "검단구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "중곡동누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기흥구하수구막힘",
+  "volume": 20,
+  "region": "기흥구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인누수공사",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로구정화조청소",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성정화조청소",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신길동변기막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕소누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단원구누수탐지",
+  "volume": 20,
+  "region": "단원구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "다산동싱크대막힘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "한남동누수탐지",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다빗물누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태안누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여의도하수구막힘",
+  "volume": 20,
+  "region": "여의도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원미구하수구막힘",
+  "volume": 20,
+  "region": "원미구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주빗물누수",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천하수구뚫음",
+  "volume": 15,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장하수구막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수받이막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수도역류방지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배관청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조고압세척",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상배수구막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산정화조",
+  "volume": 15,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관뚫어",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방하수구뚫기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평촌변기막힘",
+  "volume": 15,
+  "region": "평촌",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기통막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실변기뚫는업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실하수도막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조직관공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기배수관막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원시정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구정화조",
+  "volume": 15,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥시정화조",
+  "volume": 15,
+  "region": "시흥",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주시정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조증설",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조탈취기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동구정화조청소",
+  "volume": 15,
+  "region": "남동구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구정화조",
+  "volume": 15,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화도정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나주정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상주정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥천정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조용량산출",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양구정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영천정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진천정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨매립배관누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가건물누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상수도누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지하누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남구정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "발코니누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수진단",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물천장누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러배관누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수보수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트난방누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "층간누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수수리",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥누수원인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도로누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소방누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지하수누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수전문업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도배관누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수배관교체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥배관누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥외누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러배관누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트현관누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택누수탐지비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥외누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트온수누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "열화상누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트거실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철산동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수탐지견적",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "전원주택정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도관누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배관공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천부평누수탐지",
+  "volume": 15,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라빗물누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "열화상누수탐지기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수수리",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "진영누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광교누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포베란다누수",
+  "volume": 15,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원베란다누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "반지하누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수배관수리",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러난방누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울누수전문업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동백누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물지하누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사가격",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도배관누수비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구정화조청소",
+  "volume": 15,
+  "region": "강북구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신정동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신당동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "역촌동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오류동누수",
+  "volume": 15,
+  "region": "오류",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구누수업체",
+  "volume": 15,
+  "region": "동작구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신당동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남누수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구누수탐지업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구정화조청소",
+  "volume": 15,
+  "region": "강서구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용원누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화군누수탐지",
+  "volume": 15,
+  "region": "강화군",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화군정화조청소",
+  "volume": 15,
+  "region": "강화군",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천누수전문",
+  "volume": 15,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천빌라누수",
+  "volume": 15,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천천장누수",
+  "volume": 15,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "갈산동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인아파트누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온수관누수",
+  "volume": 15,
+  "region": "온수",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고척하수구막힘",
+  "volume": 15,
+  "region": "고척",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구누수탐지업체",
+  "volume": 15,
+  "region": "관악구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파누수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신길동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화도누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수수리",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가평누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성누수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원천장누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포누수탐지업체",
+  "volume": 15,
+  "region": "김포",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수구누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실배수구누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산외벽누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신갈동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영도누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구월누수탐지",
+  "volume": 15,
+  "region": "구월",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주시정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시싱크대막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "향남싱크대막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광교누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산정화조청소",
+  "volume": 15,
+  "region": "안산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천아파트누수",
+  "volume": 15,
+  "region": "부천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남시정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부화장실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주시정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김해정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기광주누수업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택아파트누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태안누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배곧변기막힘",
+  "volume": 15,
+  "region": "배곧",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남동공단누수탐지",
+  "volume": 15,
+  "region": "남동공단",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "단원구하수구막힘",
+  "volume": 15,
+  "region": "단원구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동안구변기막힘",
+  "volume": 15,
+  "region": "동안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마곡하수구막힘",
+  "volume": 15,
+  "region": "마곡",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구정화조수리",
+  "volume": 15,
+  "region": "마포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "만안구변기막힘",
+  "volume": 15,
+  "region": "만안구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "목감변기막힘",
+  "volume": 15,
+  "region": "목감",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "목감하수구막힘",
+  "volume": 15,
+  "region": "목감",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장위동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산누수도배",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미추홀구변기막힘",
+  "volume": 15,
+  "region": "미추홀구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미추홀구정화조청소",
+  "volume": 15,
+  "region": "미추홀구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "누수공사견적",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실누수확인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "범계변기막힘",
+  "volume": 15,
+  "region": "범계",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구운동누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "봉담누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "향남누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수검사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주시누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구아파트누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물누수원인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라베란다누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성동누수탐지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트주방누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안욕실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소사구변기막힘",
+  "volume": 15,
+  "region": "소사구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구세면대막힘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트빗물누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라옥상누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥누수비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산욕실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샤워실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도누수점검",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도요금누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수검사비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수수리비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트누수점검",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천장누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신중동누수탐지",
+  "volume": 15,
+  "region": "신중동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배곧누수",
+  "volume": 15,
+  "region": "배곧",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구정화조청소",
+  "volume": 15,
+  "region": "양천구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종구하수구막힘",
+  "volume": 15,
+  "region": "영종구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도변기막힘",
+  "volume": 15,
+  "region": "영종도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물벽누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지붕누수공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오류하수구막힘",
+  "volume": 15,
+  "region": "오류",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오이도누수탐지",
+  "volume": 15,
+  "region": "오이도",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주시정화조청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전주정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "좌변기누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원화장실누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페누수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외벽누수비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장현누수탐지",
+  "volume": 15,
+  "region": "장현",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장현변기막힘",
+  "volume": 15,
+  "region": "장현",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정왕누수탐지",
+  "volume": 15,
+  "region": "정왕",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "제물포구누수탐지",
+  "volume": 15,
+  "region": "제물포구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주안누수탐지",
+  "volume": 15,
+  "region": "주안",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주안하수구막힘",
+  "volume": 15,
+  "region": "주안",
+  "track": "클릭",
+  "status": "pending"
+ }
+]
