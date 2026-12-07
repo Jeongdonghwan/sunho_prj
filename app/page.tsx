@@ -3,11 +3,20 @@ import Link from 'next/link';
 import { CASES, OPEN_PAGES, PLACES, REGIONS, openRegions, regionPages, regionPath, pagePath, pageEncodedPath, inSitemap, postOf } from '../lib/data';
 import { BRAND, CONTACT, TRUST, KAKAO, YOUTUBE, shareMeta } from '../lib/site';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
+import { getPosts, postPath, postEncodedPath, ogKey } from '../lib/blog';
 import { Actions, IconArrow, IconMsg, JsonLd, PhoneBlock, SectionHead } from '../components/Common';
 
 const HOME_TITLE = `${BRAND} | 정화조수리·변기막힘·누수탐지 업체`;
 const HOME_DESC = '정화조·누수탐지·변기·하수구 선호환경. 수도권 전지역 365일 24시간 출동, 진단 후 견적·동의 후 작업, 무상 A/S 2년.';
-export const metadata: Metadata = {
+const BLOG_HOME_TITLE = `${BRAND} 블로그 | 변기막힘·하수구·누수탐지`;
+const BLOG_HOME_DESC = `${BRAND}이 쓰는 변기·하수구·누수 블로그입니다. 변기막힘, 하수구막힘, 누수탐지를 부르기 전에 알아 둘 내용을 정리합니다.`;
+// WEBBLOG=1(서브도메인 블로그) 빌드면 블로그 홈 메타, 아니면 본 사이트 메타 그대로
+export const metadata: Metadata = process.env.WEBBLOG ? {
+  title: BLOG_HOME_TITLE,
+  description: BLOG_HOME_DESC,
+  alternates: { canonical: '/', types: { 'application/rss+xml': '/rss.xml' } },
+  ...shareMeta('blog', `${BRAND} 변기막힘·하수구·누수탐지 블로그`, { title: BLOG_HOME_TITLE, description: BLOG_HOME_DESC, url: '/' }),
+} : {
   title: HOME_TITLE,
   description: HOME_DESC,
   alternates: { canonical: '/', types: { 'application/rss+xml': '/rss.xml' } },
@@ -47,7 +56,49 @@ const FAQ = [
   { q: '관공서·기관 발주도 가능한가요?', a: '조달청 등록업체로 공공기관 계약이 가능합니다. 세금계산서·견적서 발행 가능.' },
 ];
 
+// WEBBLOG=1 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
+function BlogHome() {
+  const posts = getPosts();
+  return (
+    <main data-webblog-home>
+      <JsonLd data={itemListJsonLd(posts.map((p) => ({ name: p.title, path: postEncodedPath(p), image: `/og/${encodeURIComponent(ogKey(p))}.jpg` })))} />
+      <section className="hero hero-home">
+        <div className="wrap hero-grid">
+          <div className="hero-text">
+            <p className="eyebrow">{CONTACT.hours} · {CONTACT.arrive}</p>
+            <h1><span><i>{BRAND} 블로그,</i></span><span><i>부르기 전에 읽는 글</i></span></h1>
+            <p className="hero-lead">{BRAND}은 정화조·누수탐지·변기·하수구 작업을 합니다. 변기막힘, 하수구막힘, 누수탐지를 부르기 전에 알아 둘 내용을 글로 정리합니다.</p>
+            <Actions />
+          </div>
+          <figure className="hero-photo mask">
+            <img src="/img/site-septic.webp" alt={`${BRAND} 기사들이 땅을 파고 새 PE정화조를 묻는 교체 공사 현장`} width={1000} height={750} />
+            <figcaption><b>{BRAND}</b>PE정화조 교체 공사 현장</figcaption>
+          </figure>
+        </div>
+      </section>
+      <div className="wrap content">
+        <section className="sec">
+          <SectionHead no="" title="최신 블로그" sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
+          <ol className="post-list">
+            {posts.slice(0, 20).map((p) => (
+              <li key={p.slug} data-reveal>
+                <Link href={postPath(p)}>
+                  <span className="meta">{p.publishedAt.replace(/-/g, '.')}</span>
+                  <h3>{p.title}</h3>
+                  <p>{p.description}</p>
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <p data-reveal><Link href="/blog/" className="more">전체 글 보기 <IconArrow /></Link></p>
+        </section>
+      </div>
+    </main>
+  );
+}
+
 export default function Home() {
+  if (process.env.WEBBLOG) return <BlogHome />;
   const regions = openRegions();
   // 메인 캐러셀: 시·구·생활권 대표 페이지 (최대 30)
   const hubs = OPEN_PAGES.filter((p) => inSitemap(p) && PLACES[p.place].kind !== '동').slice(0, 30);
