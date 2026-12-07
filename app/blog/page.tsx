@@ -7,8 +7,8 @@ import { breadcrumbJsonLd, itemListJsonLd } from '../../lib/jsonld';
 import { Actions, IconArrow, JsonLd } from '../../components/Common';
 import { BRAND, shareMeta } from '../../lib/site';
 
-const TITLE = `변기막힘·하수구·누수탐지 블로그 | ${BRAND}`;
-const DESC = `변기막힘, 하수구막힘, 누수탐지를 부르기 전에 알아 둘 내용을 ${BRAND}이 글로 정리합니다.`;
+const TITLE = process.env.WEBBLOG ? '고양·광명·서울 강서·구로·부평 변기막힘·하수구막힘·누수 | 선호환경' : `변기막힘·하수구·누수탐지 블로그 | ${BRAND}`;
+const DESC = process.env.WEBBLOG ? '고양·광명·서울 강서·구로·인천·부천·시흥·김포·안산 변기막힘·하수구막힘·싱크대막힘·누수탐지 전체 글. 막힌 원인과 순서, 선호환경' : `변기막힘, 하수구막힘, 누수탐지를 부르기 전에 알아 둘 내용을 ${BRAND}이 글로 정리합니다.`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
