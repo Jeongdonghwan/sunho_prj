@@ -10169,5 +10169,75 @@
   "region": "주안",
   "track": "클릭",
   "status": "pending"
+ },
+ {
+  "keyword": "고압세척",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기교체",
+  "volume": 12090,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러동파",
+  "volume": 590,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "비데설치",
+  "volume": 5040,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도계량기동파",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도동파",
+  "volume": 470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수도동파방지",
+  "volume": 1600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수펌프",
+  "volume": 570,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수구내시경",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실하수구냄새",
+  "volume": 3960,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
  }
 ]
